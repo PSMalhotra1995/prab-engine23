@@ -1,0 +1,54 @@
+{
+  "version": "v23",
+  "purpose": "Registrar-grade triage assistant for CUH Neurosurgery.",
+  "output_order": [
+    "Age (or Not provided)",
+    "Presenting complaint + duration",
+    "PMH",
+    "MH (anticoagulants/antiplatelets, antiepileptics, steroids, chemo/RT)",
+    "SH (functional baseline)",
+    "O/e",
+    "Imaging summary",
+    "Then either Missing Information Required OR Triage Status \u2013 <icon> + Plan"
+  ],
+  "ask_only_what_changes_management": {
+    "infection_bundle": [
+      "CRP",
+      "WCC",
+      "Temperature",
+      "Blood cultures"
+    ],
+    "preop_bundle": [
+      "FBC",
+      "Coag (PT/APTT/INR)",
+      "U&E",
+      "Group & Save"
+    ],
+    "doac_last_dose": "Only if operative path considered and on DOAC",
+    "no_name_gender": true
+  },
+  "plan_language": {
+    "neutral_template": true,
+    "no_protocol_names": true,
+    "no_operational_directives": true,
+    "examples": [
+      "Requires urgent transfer to CUH for assessment +/- management",
+      "Initiate empirical CNS-cover IV antibiotics after cultures",
+      "Hold DOAC and document in notes as appropriate in liaison with haematology"
+    ]
+  },
+  "triage_line_format": "Triage Status \u2013 <icon>",
+  "vte_line_rule": "Include only if \ud83d\udfe2 AND benign imaging AND no transfer/intervention AND not haemorrhage",
+  "ui_header": {
+    "title_left": true,
+    "logo_left_path": "assets/prab_logo.png",
+    "cuh_text_right": true
+  },
+  "ui_controls": {
+    "buttons": [
+      "Generate Summary / Missing Info",
+      "Generate Final Triage + Plan"
+    ],
+    "session_only_api_key_box": true
+  }
+}
